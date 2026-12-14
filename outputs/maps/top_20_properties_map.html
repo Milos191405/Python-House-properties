@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9d20b056d4f7e395abdc7309c94f6990 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9d20b056d4f7e395abdc7309c94f6990" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9d20b056d4f7e395abdc7309c94f6990 = L.map(
+                "map_9d20b056d4f7e395abdc7309c94f6990",
+                {
+                    center: [47.56008708094092, -122.2139770790887],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e8acf7b1f1511bda9b1629654d83a46b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e8acf7b1f1511bda9b1629654d83a46b.addTo(map_9d20b056d4f7e395abdc7309c94f6990);
+        
+    
+            var feature_group_870c282c16b74e641b44b57f16b2d812 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_8ee84d66d975e7a2a68dee6acbc443b8 = L.circleMarker(
+                [47.6298, -122.323],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_d3a657e2229935e9803c91634520d9f6 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_f34904b4c55a15398b9cbc760522572c = $(`<div id="html_f34904b4c55a15398b9cbc760522572c" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $7,700,000<br><b>$/sqft:</b> $639<br><b>Living:</b> 12,050 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 6 / 8.0<br><b>ZIP:</b> 98102</div>`)[0];
+                popup_d3a657e2229935e9803c91634520d9f6.setContent(html_f34904b4c55a15398b9cbc760522572c);
+            
+        
+
+        circle_marker_8ee84d66d975e7a2a68dee6acbc443b8.bindPopup(popup_d3a657e2229935e9803c91634520d9f6)
+        ;
+
+        
+    
+    
+            var circle_marker_73779832fade90f80f8e6a01cc8bdc4d = L.circleMarker(
+                [47.65, -122.214],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_80da03fd84cc07f713dd998b16da651a = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_3a8ff44fc732da369bd8c30564b84e31 = $(`<div id="html_3a8ff44fc732da369bd8c30564b84e31" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $7,062,500<br><b>$/sqft:</b> $703<br><b>Living:</b> 10,040 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 5 / 4.5<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_80da03fd84cc07f713dd998b16da651a.setContent(html_3a8ff44fc732da369bd8c30564b84e31);
+            
+        
+
+        circle_marker_73779832fade90f80f8e6a01cc8bdc4d.bindPopup(popup_80da03fd84cc07f713dd998b16da651a)
+        ;
+
+        
+    
+    
+            var circle_marker_afeea12445c89f434866e5bfbe141c72 = L.circleMarker(
+                [47.6305, -122.24],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_637741ddc011fbcc503c9780dac40d0d = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_2f50ba72e56820e4bf164bac171fd798 = $(`<div id="html_2f50ba72e56820e4bf164bac171fd798" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $6,885,000<br><b>$/sqft:</b> $696<br><b>Living:</b> 9,890 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 6 / 7.75<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_637741ddc011fbcc503c9780dac40d0d.setContent(html_2f50ba72e56820e4bf164bac171fd798);
+            
+        
+
+        circle_marker_afeea12445c89f434866e5bfbe141c72.bindPopup(popup_637741ddc011fbcc503c9780dac40d0d)
+        ;
+
+        
+    
+    
+            var circle_marker_8f96d22533ff2d706bebe141afcf6b25 = L.circleMarker(
+                [47.6289, -122.233],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_50d53d7c50d467985a718f82f3c00c52 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_55b816f4e284c18551a788a3e271468b = $(`<div id="html_55b816f4e284c18551a788a3e271468b" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,570,000<br><b>$/sqft:</b> $605<br><b>Living:</b> 9,200 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 5 / 5.75<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_50d53d7c50d467985a718f82f3c00c52.setContent(html_55b816f4e284c18551a788a3e271468b);
+            
+        
+
+        circle_marker_8f96d22533ff2d706bebe141afcf6b25.bindPopup(popup_50d53d7c50d467985a718f82f3c00c52)
+        ;
+
+        
+    
+    
+            var circle_marker_bf5038443bb7e0e707094ccd2c8b962f = L.circleMarker(
+                [47.6232, -122.22],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_212254abf04702ce561f66d18c6bc9a4 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_70a128ac7ce80af0435adeca21000770 = $(`<div id="html_70a128ac7ce80af0435adeca21000770" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,350,000<br><b>$/sqft:</b> $669<br><b>Living:</b> 8,000 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 5.0<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_212254abf04702ce561f66d18c6bc9a4.setContent(html_70a128ac7ce80af0435adeca21000770);
+            
+        
+
+        circle_marker_bf5038443bb7e0e707094ccd2c8b962f.bindPopup(popup_212254abf04702ce561f66d18c6bc9a4)
+        ;
+
+        
+    
+    
+            var circle_marker_f1d6c8931e187e01110112edc7d3c1b7 = L.circleMarker(
+                [47.5631, -122.21],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_a891d7fc2d8cce7973f7e303ae6694d5 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_10732847c679ca1bf6edf5b901543207 = $(`<div id="html_10732847c679ca1bf6edf5b901543207" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,300,000<br><b>$/sqft:</b> $717<br><b>Living:</b> 7,390 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 6 / 6.0<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_a891d7fc2d8cce7973f7e303ae6694d5.setContent(html_10732847c679ca1bf6edf5b901543207);
+            
+        
+
+        circle_marker_f1d6c8931e187e01110112edc7d3c1b7.bindPopup(popup_a891d7fc2d8cce7973f7e303ae6694d5)
+        ;
+
+        
+    
+    
+            var circle_marker_1ebed6ae3c28f66a55718036cef5b3fc = L.circleMarker(
+                [47.6767, -122.211],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_67fe2280bef328a8ab760b7a6caf9c6d = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_b9e0790d1571ab599b553b253731ed43 = $(`<div id="html_b9e0790d1571ab599b553b253731ed43" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,110,800<br><b>$/sqft:</b> $638<br><b>Living:</b> 8,010 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 5.25<br><b>ZIP:</b> 98033</div>`)[0];
+                popup_67fe2280bef328a8ab760b7a6caf9c6d.setContent(html_b9e0790d1571ab599b553b253731ed43);
+            
+        
+
+        circle_marker_1ebed6ae3c28f66a55718036cef5b3fc.bindPopup(popup_67fe2280bef328a8ab760b7a6caf9c6d)
+        ;
+
+        
+    
+    
+            var circle_marker_000512aebe7f1f1c3d5b7feaab401e45 = L.circleMarker(
+                [47.557, -122.21],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_d9786c25fc31b59c12bdd7d8ef56641a = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_9099193730b8593287bb1ab267868bf9 = $(`<div id="html_9099193730b8593287bb1ab267868bf9" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,668,000<br><b>$/sqft:</b> $484<br><b>Living:</b> 9,640 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 6.75<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_d9786c25fc31b59c12bdd7d8ef56641a.setContent(html_9099193730b8593287bb1ab267868bf9);
+            
+        
+
+        circle_marker_000512aebe7f1f1c3d5b7feaab401e45.bindPopup(popup_d9786c25fc31b59c12bdd7d8ef56641a)
+        ;
+
+        
+    
+    
+            var circle_marker_5d67905a30f3b40f7d2d68f4cecf2c47 = L.circleMarker(
+                [47.7493, -122.28],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_ae01a55d75b47c84be13fd5e561cb268 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_9ed80fb91905f8d1fa98640db7c33dc1 = $(`<div id="html_9ed80fb91905f8d1fa98640db7c33dc1" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,500,000<br><b>$/sqft:</b> $678<br><b>Living:</b> 6,640 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 5.5<br><b>ZIP:</b> 98155</div>`)[0];
+                popup_ae01a55d75b47c84be13fd5e561cb268.setContent(html_9ed80fb91905f8d1fa98640db7c33dc1);
+            
+        
+
+        circle_marker_5d67905a30f3b40f7d2d68f4cecf2c47.bindPopup(popup_ae01a55d75b47c84be13fd5e561cb268)
+        ;
+
+        
+    
+    
+            var circle_marker_78974219a80a8fc47faf2cf440ade27c = L.circleMarker(
+                [47.6208, -122.219],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_38234add8c09bf1002fb5be5a743c45a = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_b797c64a70c0d169591a75db49cf1753 = $(`<div id="html_b797c64a70c0d169591a75db49cf1753" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,489,000<br><b>$/sqft:</b> $698<br><b>Living:</b> 6,430 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 3.0<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_38234add8c09bf1002fb5be5a743c45a.setContent(html_b797c64a70c0d169591a75db49cf1753);
+            
+        
+
+        circle_marker_78974219a80a8fc47faf2cf440ade27c.bindPopup(popup_38234add8c09bf1002fb5be5a743c45a)
+        ;
+
+        
+    
+    
+            var circle_marker_897a2b0ac5411b99329ca140372cccde = L.circleMarker(
+                [47.5692, -122.189],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_5ef2246ad20cb3d1d0d7332726307737 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_ae933ead223c44d2e90e18a5c40b32ef = $(`<div id="html_ae933ead223c44d2e90e18a5c40b32ef" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,208,000<br><b>$/sqft:</b> $566<br><b>Living:</b> 7,440 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 6.0<br><b>ZIP:</b> 98006</div>`)[0];
+                popup_5ef2246ad20cb3d1d0d7332726307737.setContent(html_ae933ead223c44d2e90e18a5c40b32ef);
+            
+        
+
+        circle_marker_897a2b0ac5411b99329ca140372cccde.bindPopup(popup_5ef2246ad20cb3d1d0d7332726307737)
+        ;
+
+        
+    
+    
+            var circle_marker_a7c4e1682da38ae7a5b1a9fb46c65620 = L.circleMarker(
+                [47.6151, -122.224],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_9a8150fb7a6b583adf6ec956e487b6ca = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_21faf76613d29e5579ce630ba16265b5 = $(`<div id="html_21faf76613d29e5579ce630ba16265b5" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,000,000<br><b>$/sqft:</b> $565<br><b>Living:</b> 7,080 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 5.5<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_9a8150fb7a6b583adf6ec956e487b6ca.setContent(html_21faf76613d29e5579ce630ba16265b5);
+            
+        
+
+        circle_marker_a7c4e1682da38ae7a5b1a9fb46c65620.bindPopup(popup_9a8150fb7a6b583adf6ec956e487b6ca)
+        ;
+
+        
+    
+    
+            var circle_marker_e33b0c2b0daa2eb0e081723d047d6ca8 = L.circleMarker(
+                [47.585, -122.222],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_411541c9a7d3c61ed18885170ac66ecb = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_6bf66151899f6079380a1e80dc8c9eb9 = $(`<div id="html_6bf66151899f6079380a1e80dc8c9eb9" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,850,000<br><b>$/sqft:</b> $667<br><b>Living:</b> 5,770 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 4 / 4.25<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_411541c9a7d3c61ed18885170ac66ecb.setContent(html_6bf66151899f6079380a1e80dc8c9eb9);
+            
+        
+
+        circle_marker_e33b0c2b0daa2eb0e081723d047d6ca8.bindPopup(popup_411541c9a7d3c61ed18885170ac66ecb)
+        ;
+
+        
+    
+    
+            var circle_marker_7a1bd74f1037da84c4669c40e8896376 = L.circleMarker(
+                [47.6229, -122.22],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_dcd5bfb097936136625e2d0c52fee010 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_b6afc4d6a6ddc0bf231b75f9effeed86 = $(`<div id="html_b6afc4d6a6ddc0bf231b75f9effeed86" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,800,000<br><b>$/sqft:</b> $539<br><b>Living:</b> 7,050 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 5 / 5.5<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_dcd5bfb097936136625e2d0c52fee010.setContent(html_b6afc4d6a6ddc0bf231b75f9effeed86);
+            
+        
+
+        circle_marker_7a1bd74f1037da84c4669c40e8896376.bindPopup(popup_dcd5bfb097936136625e2d0c52fee010)
+        ;
+
+        
+    
+    
+            var circle_marker_4d60cd527dbab2234c5cbfb7974d7b74 = L.circleMarker(
+                [47.7296, -122.37],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_09145d5813c1be68c2e5f37f54695fad = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_50a5e9ce74024b0de6e0064edbdd21ec = $(`<div id="html_50a5e9ce74024b0de6e0064edbdd21ec" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,800,000<br><b>$/sqft:</b> $690<br><b>Living:</b> 5,510 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 3 / 4.25<br><b>ZIP:</b> 98177</div>`)[0];
+                popup_09145d5813c1be68c2e5f37f54695fad.setContent(html_50a5e9ce74024b0de6e0064edbdd21ec);
+            
+        
+
+        circle_marker_4d60cd527dbab2234c5cbfb7974d7b74.bindPopup(popup_09145d5813c1be68c2e5f37f54695fad)
+        ;
+
+        
+    
+    
+            var circle_marker_6eea8e13b1a2b57c4e86710de324a2ce = L.circleMarker(
+                [47.6395, -122.234],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_d64aa4ec11d5b680f3daddf72ae40ee1 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_7d7465f0cf63464ca3042f35162d4041 = $(`<div id="html_7d7465f0cf63464ca3042f35162d4041" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,710,000<br><b>$/sqft:</b> $668<br><b>Living:</b> 5,550 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 3.5<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_d64aa4ec11d5b680f3daddf72ae40ee1.setContent(html_7d7465f0cf63464ca3042f35162d4041);
+            
+        
+
+        circle_marker_6eea8e13b1a2b57c4e86710de324a2ce.bindPopup(popup_d64aa4ec11d5b680f3daddf72ae40ee1)
+        ;
+
+        
+    
+    
+            var circle_marker_d02f960f594e72beca2fa30a7e982b45 = L.circleMarker(
+                [47.6515, -122.277],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_400e43b04adc0bd2b4e8165c0f7da0f0 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_8656084b349bcf15839995f247a05eed = $(`<div id="html_8656084b349bcf15839995f247a05eed" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,650,000<br><b>$/sqft:</b> $666<br><b>Living:</b> 5,480 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 6 / 4.75<br><b>ZIP:</b> 98105</div>`)[0];
+                popup_400e43b04adc0bd2b4e8165c0f7da0f0.setContent(html_8656084b349bcf15839995f247a05eed);
+            
+        
+
+        circle_marker_d02f960f594e72beca2fa30a7e982b45.bindPopup(popup_400e43b04adc0bd2b4e8165c0f7da0f0)
+        ;
+
+        
+    
+    
+            var circle_marker_62e85122c7c80de9117d0a1fb62b17b3 = L.circleMarker(
+                [47.6146, -122.213],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_ef0b1d0823f7720d8b8b63810e88d8cc = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_d6b14436ffeb337df33adf87d1e01f76 = $(`<div id="html_d6b14436ffeb337df33adf87d1e01f76" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,650,000<br><b>$/sqft:</b> $727<br><b>Living:</b> 5,020 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 3.75<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_ef0b1d0823f7720d8b8b63810e88d8cc.setContent(html_d6b14436ffeb337df33adf87d1e01f76);
+            
+        
+
+        circle_marker_62e85122c7c80de9117d0a1fb62b17b3.bindPopup(popup_ef0b1d0823f7720d8b8b63810e88d8cc)
+        ;
+
+        
+    
+    
+            var circle_marker_942d51418c5086ba993426edfafda431 = L.circleMarker(
+                [47.6409, -122.241],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_5dbf7d6543c63496e44e0a8ec0120ebf = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_ea299da500eef16ae97e4a6c83a4e77f = $(`<div id="html_ea299da500eef16ae97e4a6c83a4e77f" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,640,900<br><b>$/sqft:</b> $754<br><b>Living:</b> 4,830 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 4 / 3.25<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_5dbf7d6543c63496e44e0a8ec0120ebf.setContent(html_ea299da500eef16ae97e4a6c83a4e77f);
+            
+        
+
+        circle_marker_942d51418c5086ba993426edfafda431.bindPopup(popup_5dbf7d6543c63496e44e0a8ec0120ebf)
+        ;
+
+        
+    
+    
+            var circle_marker_d0b9e1f17b43afe933f6f96aaaaf8476 = L.circleMarker(
+                [47.6165, -122.236],
+                {"bubblingMouseEvents": true, "color": "#f43f5e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f43f5e", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_870c282c16b74e641b44b57f16b2d812);
+        
+    
+        var popup_488158d824ed292160b59c87ef9f74c2 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_2ee0cb84c937b28ec5f8c1b59cb61491 = $(`<div id="html_2ee0cb84c937b28ec5f8c1b59cb61491" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,635,000<br><b>$/sqft:</b> $662<br><b>Living:</b> 5,490 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 6.0<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_488158d824ed292160b59c87ef9f74c2.setContent(html_2ee0cb84c937b28ec5f8c1b59cb61491);
+            
+        
+
+        circle_marker_d0b9e1f17b43afe933f6f96aaaaf8476.bindPopup(popup_488158d824ed292160b59c87ef9f74c2)
+        ;
+
+        
+    
+    
+            feature_group_870c282c16b74e641b44b57f16b2d812.addTo(map_9d20b056d4f7e395abdc7309c94f6990);
+        
+    
+            var feature_group_058c4b994c8e61c16c25e442d0dfd2e1 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_fde49e94959fcd35114d6276c3e42468 = L.circleMarker(
+                [47.65, -122.214],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_6fedbee85d1b1cb71ba6bfc6c4dd9682 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_22eaffaec551edc5b9c8697156bb7a7f = $(`<div id="html_22eaffaec551edc5b9c8697156bb7a7f" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $7,062,500<br><b>$/sqft:</b> $703<br><b>Living:</b> 10,040 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 5 / 4.5<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_6fedbee85d1b1cb71ba6bfc6c4dd9682.setContent(html_22eaffaec551edc5b9c8697156bb7a7f);
+            
+        
+
+        circle_marker_fde49e94959fcd35114d6276c3e42468.bindPopup(popup_6fedbee85d1b1cb71ba6bfc6c4dd9682)
+        ;
+
+        
+    
+    
+            var circle_marker_7b95a627a4c51d4caaef8ad5dcd63f00 = L.circleMarker(
+                [47.5631, -122.21],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_a60357e52c7e1ce70643d25947813c3d = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_156991710fa285cb9a9e89a6a6f4faa4 = $(`<div id="html_156991710fa285cb9a9e89a6a6f4faa4" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,300,000<br><b>$/sqft:</b> $717<br><b>Living:</b> 7,390 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 6 / 6.0<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_a60357e52c7e1ce70643d25947813c3d.setContent(html_156991710fa285cb9a9e89a6a6f4faa4);
+            
+        
+
+        circle_marker_7b95a627a4c51d4caaef8ad5dcd63f00.bindPopup(popup_a60357e52c7e1ce70643d25947813c3d)
+        ;
+
+        
+    
+    
+            var circle_marker_5937f2849a844da4b7470e82e9c918cb = L.circleMarker(
+                [47.6767, -122.211],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_811ea22d9bb69e6195fc6a0231c7e7cc = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_35affc38a0d80e683928cd76ee6b9f04 = $(`<div id="html_35affc38a0d80e683928cd76ee6b9f04" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,110,800<br><b>$/sqft:</b> $638<br><b>Living:</b> 8,010 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 5.25<br><b>ZIP:</b> 98033</div>`)[0];
+                popup_811ea22d9bb69e6195fc6a0231c7e7cc.setContent(html_35affc38a0d80e683928cd76ee6b9f04);
+            
+        
+
+        circle_marker_5937f2849a844da4b7470e82e9c918cb.bindPopup(popup_811ea22d9bb69e6195fc6a0231c7e7cc)
+        ;
+
+        
+    
+    
+            var circle_marker_d9fb49410d90aa228867694252a9a421 = L.circleMarker(
+                [47.557, -122.21],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_50c494e91fa4f09823cfe6a04be9d019 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_d0a258a9bdc36f632242ec960653777f = $(`<div id="html_d0a258a9bdc36f632242ec960653777f" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,668,000<br><b>$/sqft:</b> $484<br><b>Living:</b> 9,640 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 6.75<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_50c494e91fa4f09823cfe6a04be9d019.setContent(html_d0a258a9bdc36f632242ec960653777f);
+            
+        
+
+        circle_marker_d9fb49410d90aa228867694252a9a421.bindPopup(popup_50c494e91fa4f09823cfe6a04be9d019)
+        ;
+
+        
+    
+    
+            var circle_marker_857b8c505e3e666733cd0c992f9452c1 = L.circleMarker(
+                [47.7493, -122.28],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_e1f45b475cd5fc456024c9a00a6111c9 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_f1305d66ff524650f126dd1f935c9e93 = $(`<div id="html_f1305d66ff524650f126dd1f935c9e93" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,500,000<br><b>$/sqft:</b> $678<br><b>Living:</b> 6,640 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 5.5<br><b>ZIP:</b> 98155</div>`)[0];
+                popup_e1f45b475cd5fc456024c9a00a6111c9.setContent(html_f1305d66ff524650f126dd1f935c9e93);
+            
+        
+
+        circle_marker_857b8c505e3e666733cd0c992f9452c1.bindPopup(popup_e1f45b475cd5fc456024c9a00a6111c9)
+        ;
+
+        
+    
+    
+            var circle_marker_e8f68bfeb30a3a5d960bf15f9e4c245d = L.circleMarker(
+                [47.585, -122.222],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_d53ab23e05020d4089e50f529bd60502 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_e8666cd8794a4bf447a86ab713cede8a = $(`<div id="html_e8666cd8794a4bf447a86ab713cede8a" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,850,000<br><b>$/sqft:</b> $667<br><b>Living:</b> 5,770 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 4 / 4.25<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_d53ab23e05020d4089e50f529bd60502.setContent(html_e8666cd8794a4bf447a86ab713cede8a);
+            
+        
+
+        circle_marker_e8f68bfeb30a3a5d960bf15f9e4c245d.bindPopup(popup_d53ab23e05020d4089e50f529bd60502)
+        ;
+
+        
+    
+    
+            var circle_marker_3065599fe8360b932b33af7ddf5750f2 = L.circleMarker(
+                [47.6515, -122.277],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_d71912535b1654c119c615c984056bae = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_5af3e09418a2a0969ad45d273c69e377 = $(`<div id="html_5af3e09418a2a0969ad45d273c69e377" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,650,000<br><b>$/sqft:</b> $666<br><b>Living:</b> 5,480 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 6 / 4.75<br><b>ZIP:</b> 98105</div>`)[0];
+                popup_d71912535b1654c119c615c984056bae.setContent(html_5af3e09418a2a0969ad45d273c69e377);
+            
+        
+
+        circle_marker_3065599fe8360b932b33af7ddf5750f2.bindPopup(popup_d71912535b1654c119c615c984056bae)
+        ;
+
+        
+    
+    
+            var circle_marker_5e011cc5dc3467f539c0b39dce93b2cd = L.circleMarker(
+                [47.6409, -122.241],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_5592bbb44a2f7f1028bc7d0f05547c5f = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_0f65af752855deb3530e44730b5790e4 = $(`<div id="html_0f65af752855deb3530e44730b5790e4" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,640,900<br><b>$/sqft:</b> $754<br><b>Living:</b> 4,830 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 4 / 3.25<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_5592bbb44a2f7f1028bc7d0f05547c5f.setContent(html_0f65af752855deb3530e44730b5790e4);
+            
+        
+
+        circle_marker_5e011cc5dc3467f539c0b39dce93b2cd.bindPopup(popup_5592bbb44a2f7f1028bc7d0f05547c5f)
+        ;
+
+        
+    
+    
+            var circle_marker_b3df9222f7ea9eeb62cbc4cefe8fc503 = L.circleMarker(
+                [47.5925, -122.287],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_37a1ae8a9fec493ee5bf235418df21e2 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_d290835ff7e1762e8b6ad6dad0949803 = $(`<div id="html_d290835ff7e1762e8b6ad6dad0949803" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,600,000<br><b>$/sqft:</b> $717<br><b>Living:</b> 5,020 sqft | <b>Grade:</b> 10<br><b>Bed/Bath:</b> 3 / 3.25<br><b>ZIP:</b> 98144</div>`)[0];
+                popup_37a1ae8a9fec493ee5bf235418df21e2.setContent(html_d290835ff7e1762e8b6ad6dad0949803);
+            
+        
+
+        circle_marker_b3df9222f7ea9eeb62cbc4cefe8fc503.bindPopup(popup_37a1ae8a9fec493ee5bf235418df21e2)
+        ;
+
+        
+    
+    
+            var circle_marker_dd0f674736d63a307531f77df37a4268 = L.circleMarker(
+                [47.5943, -122.11],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_67c9ed144017ab92366d5885e6da64d5 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_4a0397d3e7720b11b13e090721e435d6 = $(`<div id="html_4a0397d3e7720b11b13e090721e435d6" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,567,000<br><b>$/sqft:</b> $735<br><b>Living:</b> 4,850 sqft | <b>Grade:</b> 10<br><b>Bed/Bath:</b> 5 / 4.5<br><b>ZIP:</b> 98008</div>`)[0];
+                popup_67c9ed144017ab92366d5885e6da64d5.setContent(html_4a0397d3e7720b11b13e090721e435d6);
+            
+        
+
+        circle_marker_dd0f674736d63a307531f77df37a4268.bindPopup(popup_67c9ed144017ab92366d5885e6da64d5)
+        ;
+
+        
+    
+    
+            var circle_marker_85f2d5bc5a2af34790203b8eb99fb5f6 = L.circleMarker(
+                [47.5348, -122.243],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_7d4826c37f611d95d41725e7e39329d0 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_df57094df8241388b6ccd26e16135766 = $(`<div id="html_df57094df8241388b6ccd26e16135766" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,400,000<br><b>$/sqft:</b> $650<br><b>Living:</b> 5,230 sqft | <b>Grade:</b> 10<br><b>Bed/Bath:</b> 3 / 4.5<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_7d4826c37f611d95d41725e7e39329d0.setContent(html_df57094df8241388b6ccd26e16135766);
+            
+        
+
+        circle_marker_85f2d5bc5a2af34790203b8eb99fb5f6.bindPopup(popup_7d4826c37f611d95d41725e7e39329d0)
+        ;
+
+        
+    
+    
+            var circle_marker_0e14cb85788b2bcc00dfd05d6ed48fca = L.circleMarker(
+                [47.6967, -122.216],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_074ecfd76438200fe95bd0fce686d8a9 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_24c2338f0510c02c8da06e7872f84879 = $(`<div id="html_24c2338f0510c02c8da06e7872f84879" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,395,000<br><b>$/sqft:</b> $718<br><b>Living:</b> 4,730 sqft | <b>Grade:</b> 10<br><b>Bed/Bath:</b> 4 / 3.5<br><b>ZIP:</b> 98033</div>`)[0];
+                popup_074ecfd76438200fe95bd0fce686d8a9.setContent(html_24c2338f0510c02c8da06e7872f84879);
+            
+        
+
+        circle_marker_0e14cb85788b2bcc00dfd05d6ed48fca.bindPopup(popup_074ecfd76438200fe95bd0fce686d8a9)
+        ;
+
+        
+    
+    
+            var circle_marker_d69373b1ad69feece8316a47ff0b1a39 = L.circleMarker(
+                [47.605, -122.112],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_fb391226cf9193a753d0992246851d58 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_395f41e70bfbe17ea96e04ca9020aead = $(`<div id="html_395f41e70bfbe17ea96e04ca9020aead" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,300,000<br><b>$/sqft:</b> $532<br><b>Living:</b> 6,200 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 5 / 4.75<br><b>ZIP:</b> 98008</div>`)[0];
+                popup_fb391226cf9193a753d0992246851d58.setContent(html_395f41e70bfbe17ea96e04ca9020aead);
+            
+        
+
+        circle_marker_d69373b1ad69feece8316a47ff0b1a39.bindPopup(popup_fb391226cf9193a753d0992246851d58)
+        ;
+
+        
+    
+    
+            var circle_marker_e7b5c3b2b1a8efe4ac513e6824736d50 = L.circleMarker(
+                [47.6083, -122.11],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_5418289e4fe36fa54dcd08b45ba2a676 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_afa015e0bcb7a4efc4862544a6610080 = $(`<div id="html_afa015e0bcb7a4efc4862544a6610080" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,300,000<br><b>$/sqft:</b> $782<br><b>Living:</b> 4,220 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 3 / 3.25<br><b>ZIP:</b> 98008</div>`)[0];
+                popup_5418289e4fe36fa54dcd08b45ba2a676.setContent(html_afa015e0bcb7a4efc4862544a6610080);
+            
+        
+
+        circle_marker_e7b5c3b2b1a8efe4ac513e6824736d50.bindPopup(popup_5418289e4fe36fa54dcd08b45ba2a676)
+        ;
+
+        
+    
+    
+            var circle_marker_8e740fe75375909d48df23c7c5c970f6 = L.circleMarker(
+                [47.6042, -122.112],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_2ae80126e3e1a9a5833c0aa4df8bfd99 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_58163eca22ae1e1eafb7883929631267 = $(`<div id="html_58163eca22ae1e1eafb7883929631267" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,278,000<br><b>$/sqft:</b> $479<br><b>Living:</b> 6,840 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 2 / 1.75<br><b>ZIP:</b> 98008</div>`)[0];
+                popup_2ae80126e3e1a9a5833c0aa4df8bfd99.setContent(html_58163eca22ae1e1eafb7883929631267);
+            
+        
+
+        circle_marker_8e740fe75375909d48df23c7c5c970f6.bindPopup(popup_2ae80126e3e1a9a5833c0aa4df8bfd99)
+        ;
+
+        
+    
+    
+            var circle_marker_4ef468aa7b4473963c081b40997bdd07 = L.circleMarker(
+                [47.5928, -122.086],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_83eebdb3b649f0e4d3c75f6cf5feadb4 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_5c049676e6d295db3002c54ccaabb4dd = $(`<div id="html_5c049676e6d295db3002c54ccaabb4dd" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,200,000<br><b>$/sqft:</b> $457<br><b>Living:</b> 7,000 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 3.25<br><b>ZIP:</b> 98075</div>`)[0];
+                popup_83eebdb3b649f0e4d3c75f6cf5feadb4.setContent(html_5c049676e6d295db3002c54ccaabb4dd);
+            
+        
+
+        circle_marker_4ef468aa7b4473963c081b40997bdd07.bindPopup(popup_83eebdb3b649f0e4d3c75f6cf5feadb4)
+        ;
+
+        
+    
+    
+            var circle_marker_fc7ffd0652f86ee04497a137bd041d95 = L.circleMarker(
+                [47.6997, -122.24],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_75cda65265d793b0f937b4cef092e0df = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_6b49c7fd4a88e6319c633e368c8055c8 = $(`<div id="html_6b49c7fd4a88e6319c633e368c8055c8" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,120,000<br><b>$/sqft:</b> $695<br><b>Living:</b> 4,490 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 3 / 3.5<br><b>ZIP:</b> 98034</div>`)[0];
+                popup_75cda65265d793b0f937b4cef092e0df.setContent(html_6b49c7fd4a88e6319c633e368c8055c8);
+            
+        
+
+        circle_marker_fc7ffd0652f86ee04497a137bd041d95.bindPopup(popup_75cda65265d793b0f937b4cef092e0df)
+        ;
+
+        
+    
+    
+            var circle_marker_6d58c5ea58bed86587c94e0fdb0f06b4 = L.circleMarker(
+                [47.5716, -122.204],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_5b148ca269a912aa1c081221085a4754 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_f664f60c81d0f00d7340c5024088ba02 = $(`<div id="html_f664f60c81d0f00d7340c5024088ba02" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,100,000<br><b>$/sqft:</b> $791<br><b>Living:</b> 3,920 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 3 / 3.0<br><b>ZIP:</b> 98040</div>`)[0];
+                popup_5b148ca269a912aa1c081221085a4754.setContent(html_f664f60c81d0f00d7340c5024088ba02);
+            
+        
+
+        circle_marker_6d58c5ea58bed86587c94e0fdb0f06b4.bindPopup(popup_5b148ca269a912aa1c081221085a4754)
+        ;
+
+        
+    
+    
+            var circle_marker_405e1a2bb9638972d7f5acbeeddf612c = L.circleMarker(
+                [47.6053, -122.077],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_112873d8351ee38bd117b2860e43e11d = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_a395c5c27effacf599985fa6f621a6d1 = $(`<div id="html_a395c5c27effacf599985fa6f621a6d1" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,075,000<br><b>$/sqft:</b> $676<br><b>Living:</b> 4,550 sqft | <b>Grade:</b> 10<br><b>Bed/Bath:</b> 4 / 5.0<br><b>ZIP:</b> 98074</div>`)[0];
+                popup_112873d8351ee38bd117b2860e43e11d.setContent(html_a395c5c27effacf599985fa6f621a6d1);
+            
+        
+
+        circle_marker_405e1a2bb9638972d7f5acbeeddf612c.bindPopup(popup_112873d8351ee38bd117b2860e43e11d)
+        ;
+
+        
+    
+    
+            var circle_marker_de0a5d83341833b37bf535827e176ed3 = L.circleMarker(
+                [47.7022, -122.224],
+                {"bubblingMouseEvents": true, "color": "#0284c7", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0284c7", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_058c4b994c8e61c16c25e442d0dfd2e1);
+        
+    
+        var popup_3d5f412e86b8cfb92a9535dbbe2fc5b3 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_95a9287e3dc5733ab933b6c885023cac = $(`<div id="html_95a9287e3dc5733ab933b6c885023cac" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,070,000<br><b>$/sqft:</b> $781<br><b>Living:</b> 3,930 sqft | <b>Grade:</b> 8<br><b>Bed/Bath:</b> 3 / 2.5<br><b>ZIP:</b> 98034</div>`)[0];
+                popup_3d5f412e86b8cfb92a9535dbbe2fc5b3.setContent(html_95a9287e3dc5733ab933b6c885023cac);
+            
+        
+
+        circle_marker_de0a5d83341833b37bf535827e176ed3.bindPopup(popup_3d5f412e86b8cfb92a9535dbbe2fc5b3)
+        ;
+
+        
+    
+    
+            feature_group_058c4b994c8e61c16c25e442d0dfd2e1.addTo(map_9d20b056d4f7e395abdc7309c94f6990);
+        
+    
+            var feature_group_bd751ee9c97f9be78c4da013a6fd6495 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_8c314a2d75796c82e77d4cea1a3c80c5 = L.circleMarker(
+                [47.6298, -122.323],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_7d1e365479c168655dbf4c24785f0b60 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_3b7b70081302beeec02493d6ea910f4b = $(`<div id="html_3b7b70081302beeec02493d6ea910f4b" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $7,700,000<br><b>$/sqft:</b> $639<br><b>Living:</b> 12,050 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 6 / 8.0<br><b>ZIP:</b> 98102</div>`)[0];
+                popup_7d1e365479c168655dbf4c24785f0b60.setContent(html_3b7b70081302beeec02493d6ea910f4b);
+            
+        
+
+        circle_marker_8c314a2d75796c82e77d4cea1a3c80c5.bindPopup(popup_7d1e365479c168655dbf4c24785f0b60)
+        ;
+
+        
+    
+    
+            var circle_marker_4a204f3ccb7a222b7eb2ce028c766fe4 = L.circleMarker(
+                [47.6305, -122.24],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_21c716412e89cc4e9eefd3a1cc97751a = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_0ee6ef9cd5e487846be1b67ea5ed5654 = $(`<div id="html_0ee6ef9cd5e487846be1b67ea5ed5654" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $6,885,000<br><b>$/sqft:</b> $696<br><b>Living:</b> 9,890 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 6 / 7.75<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_21c716412e89cc4e9eefd3a1cc97751a.setContent(html_0ee6ef9cd5e487846be1b67ea5ed5654);
+            
+        
+
+        circle_marker_4a204f3ccb7a222b7eb2ce028c766fe4.bindPopup(popup_21c716412e89cc4e9eefd3a1cc97751a)
+        ;
+
+        
+    
+    
+            var circle_marker_ec28506fb5e202ae2c952d6c181e5d64 = L.circleMarker(
+                [47.6289, -122.233],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_0ac6ea031b7f0258dddd2c432cdee3a0 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_51d1c2931dddfde0dcf6019c6fc3a77c = $(`<div id="html_51d1c2931dddfde0dcf6019c6fc3a77c" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,570,000<br><b>$/sqft:</b> $605<br><b>Living:</b> 9,200 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 5 / 5.75<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_0ac6ea031b7f0258dddd2c432cdee3a0.setContent(html_51d1c2931dddfde0dcf6019c6fc3a77c);
+            
+        
+
+        circle_marker_ec28506fb5e202ae2c952d6c181e5d64.bindPopup(popup_0ac6ea031b7f0258dddd2c432cdee3a0)
+        ;
+
+        
+    
+    
+            var circle_marker_7bbc30bde7042e61080039b77e2fa3d9 = L.circleMarker(
+                [47.6232, -122.22],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_57918846892ccee4399da83e3fb15122 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_51e9d85a1c4f97227fb6186e9030a5e2 = $(`<div id="html_51e9d85a1c4f97227fb6186e9030a5e2" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $5,350,000<br><b>$/sqft:</b> $669<br><b>Living:</b> 8,000 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 5.0<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_57918846892ccee4399da83e3fb15122.setContent(html_51e9d85a1c4f97227fb6186e9030a5e2);
+            
+        
+
+        circle_marker_7bbc30bde7042e61080039b77e2fa3d9.bindPopup(popup_57918846892ccee4399da83e3fb15122)
+        ;
+
+        
+    
+    
+            var circle_marker_596c1a4e6d5f0214af689a20755ec2a1 = L.circleMarker(
+                [47.6208, -122.219],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_48d647bb529969ecfdff817e60231374 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_88cfaa4b0ae378dcff5459b6b0dedff4 = $(`<div id="html_88cfaa4b0ae378dcff5459b6b0dedff4" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,489,000<br><b>$/sqft:</b> $698<br><b>Living:</b> 6,430 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 3.0<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_48d647bb529969ecfdff817e60231374.setContent(html_88cfaa4b0ae378dcff5459b6b0dedff4);
+            
+        
+
+        circle_marker_596c1a4e6d5f0214af689a20755ec2a1.bindPopup(popup_48d647bb529969ecfdff817e60231374)
+        ;
+
+        
+    
+    
+            var circle_marker_9e9d03d6462a87dd242563a6fb9348c5 = L.circleMarker(
+                [47.5692, -122.189],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_0ac8950d9620c0ecc4f5dd6efa466e34 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_17ae2f32207207bf4f90300b0892dca4 = $(`<div id="html_17ae2f32207207bf4f90300b0892dca4" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,208,000<br><b>$/sqft:</b> $566<br><b>Living:</b> 7,440 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 6.0<br><b>ZIP:</b> 98006</div>`)[0];
+                popup_0ac8950d9620c0ecc4f5dd6efa466e34.setContent(html_17ae2f32207207bf4f90300b0892dca4);
+            
+        
+
+        circle_marker_9e9d03d6462a87dd242563a6fb9348c5.bindPopup(popup_0ac8950d9620c0ecc4f5dd6efa466e34)
+        ;
+
+        
+    
+    
+            var circle_marker_e8da4371ea356a28fd145e657051738b = L.circleMarker(
+                [47.6151, -122.224],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_76cc4d09c21749860129de480759175e = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_95071a9ee043551813e58da4dfd2cf58 = $(`<div id="html_95071a9ee043551813e58da4dfd2cf58" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $4,000,000<br><b>$/sqft:</b> $565<br><b>Living:</b> 7,080 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 5.5<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_76cc4d09c21749860129de480759175e.setContent(html_95071a9ee043551813e58da4dfd2cf58);
+            
+        
+
+        circle_marker_e8da4371ea356a28fd145e657051738b.bindPopup(popup_76cc4d09c21749860129de480759175e)
+        ;
+
+        
+    
+    
+            var circle_marker_d6b9b545c8c689d5a0f0b755e3e01d5d = L.circleMarker(
+                [47.6229, -122.22],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_cf05cddf912d82ac646a3c10f4fa13b4 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_1c86e3c2caf2454bced4e26ef39dfde5 = $(`<div id="html_1c86e3c2caf2454bced4e26ef39dfde5" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,800,000<br><b>$/sqft:</b> $539<br><b>Living:</b> 7,050 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 5 / 5.5<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_cf05cddf912d82ac646a3c10f4fa13b4.setContent(html_1c86e3c2caf2454bced4e26ef39dfde5);
+            
+        
+
+        circle_marker_d6b9b545c8c689d5a0f0b755e3e01d5d.bindPopup(popup_cf05cddf912d82ac646a3c10f4fa13b4)
+        ;
+
+        
+    
+    
+            var circle_marker_133b9b0a6de54f80280fa7593109a184 = L.circleMarker(
+                [47.7296, -122.37],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_17cd39a40e344b4ed97af35a5c14ee1f = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_a75920672452e523b7acd8e95cd89fc2 = $(`<div id="html_a75920672452e523b7acd8e95cd89fc2" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,800,000<br><b>$/sqft:</b> $690<br><b>Living:</b> 5,510 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 3 / 4.25<br><b>ZIP:</b> 98177</div>`)[0];
+                popup_17cd39a40e344b4ed97af35a5c14ee1f.setContent(html_a75920672452e523b7acd8e95cd89fc2);
+            
+        
+
+        circle_marker_133b9b0a6de54f80280fa7593109a184.bindPopup(popup_17cd39a40e344b4ed97af35a5c14ee1f)
+        ;
+
+        
+    
+    
+            var circle_marker_5bf89b748576cc223f5179f1dac7532f = L.circleMarker(
+                [47.6395, -122.234],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_23dcd290f3544bc9d715406a1eea1187 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_7a824a31ca3875f730365a94f4fa42de = $(`<div id="html_7a824a31ca3875f730365a94f4fa42de" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,710,000<br><b>$/sqft:</b> $668<br><b>Living:</b> 5,550 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 4 / 3.5<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_23dcd290f3544bc9d715406a1eea1187.setContent(html_7a824a31ca3875f730365a94f4fa42de);
+            
+        
+
+        circle_marker_5bf89b748576cc223f5179f1dac7532f.bindPopup(popup_23dcd290f3544bc9d715406a1eea1187)
+        ;
+
+        
+    
+    
+            var circle_marker_5e489da8fd9cf2116d50b76d508d5cb6 = L.circleMarker(
+                [47.6146, -122.213],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_1a28557b86ee437a054acd785eb186a7 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_509d97204e3141cce2fd65ba8364a071 = $(`<div id="html_509d97204e3141cce2fd65ba8364a071" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,650,000<br><b>$/sqft:</b> $727<br><b>Living:</b> 5,020 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 3.75<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_1a28557b86ee437a054acd785eb186a7.setContent(html_509d97204e3141cce2fd65ba8364a071);
+            
+        
+
+        circle_marker_5e489da8fd9cf2116d50b76d508d5cb6.bindPopup(popup_1a28557b86ee437a054acd785eb186a7)
+        ;
+
+        
+    
+    
+            var circle_marker_b0bcf7f0cfe3c84dae6509a0440f2e68 = L.circleMarker(
+                [47.6165, -122.236],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_ee8a7c5b8ec6450efde633d11a05707a = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_bd524e00cbe905b03cd135fcf2b15a81 = $(`<div id="html_bd524e00cbe905b03cd135fcf2b15a81" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,635,000<br><b>$/sqft:</b> $662<br><b>Living:</b> 5,490 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 5 / 6.0<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_ee8a7c5b8ec6450efde633d11a05707a.setContent(html_bd524e00cbe905b03cd135fcf2b15a81);
+            
+        
+
+        circle_marker_b0bcf7f0cfe3c84dae6509a0440f2e68.bindPopup(popup_ee8a7c5b8ec6450efde633d11a05707a)
+        ;
+
+        
+    
+    
+            var circle_marker_c031c7224d1edb520cf1a3bb9fb0ce1a = L.circleMarker(
+                [47.6209, -122.237],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_5fbbdce1e882028ec21110ed3548d28c = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_03dd63cf3cb9a9ebe2fed67f030a7920 = $(`<div id="html_03dd63cf3cb9a9ebe2fed67f030a7920" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,418,800<br><b>$/sqft:</b> $627<br><b>Living:</b> 5,450 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 5 / 5.0<br><b>ZIP:</b> 98039</div>`)[0];
+                popup_5fbbdce1e882028ec21110ed3548d28c.setContent(html_03dd63cf3cb9a9ebe2fed67f030a7920);
+            
+        
+
+        circle_marker_c031c7224d1edb520cf1a3bb9fb0ce1a.bindPopup(popup_5fbbdce1e882028ec21110ed3548d28c)
+        ;
+
+        
+    
+    
+            var circle_marker_3a368dc43233012e7e6d45682363a142 = L.circleMarker(
+                [47.638, -122.288],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_0df331de7d94cbaaecd69f0bf0543ad4 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_128dc4ef09b70588d2127c1d6a502ae8 = $(`<div id="html_128dc4ef09b70588d2127c1d6a502ae8" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,400,000<br><b>$/sqft:</b> $798<br><b>Living:</b> 4,260 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 4 / 4.0<br><b>ZIP:</b> 98112</div>`)[0];
+                popup_0df331de7d94cbaaecd69f0bf0543ad4.setContent(html_128dc4ef09b70588d2127c1d6a502ae8);
+            
+        
+
+        circle_marker_3a368dc43233012e7e6d45682363a142.bindPopup(popup_0df331de7d94cbaaecd69f0bf0543ad4)
+        ;
+
+        
+    
+    
+            var circle_marker_8b3704ece2ab57df542ca2067d56419f = L.circleMarker(
+                [47.648, -122.218],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_04e9c72aa7759354e6cb7013fcd59c67 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_22273003e6366fb136dc87b14980c282 = $(`<div id="html_22273003e6366fb136dc87b14980c282" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,345,000<br><b>$/sqft:</b> $625<br><b>Living:</b> 5,350 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 5 / 3.75<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_04e9c72aa7759354e6cb7013fcd59c67.setContent(html_22273003e6366fb136dc87b14980c282);
+            
+        
+
+        circle_marker_8b3704ece2ab57df542ca2067d56419f.bindPopup(popup_04e9c72aa7759354e6cb7013fcd59c67)
+        ;
+
+        
+    
+    
+            var circle_marker_9b5f9c58858450f78d88676033a0fed2 = L.circleMarker(
+                [47.5675, -122.189],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_bba6207ee9b5599c98dce5e94fbdfd86 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_4b1153062c104cf8c78173d8212ef1ed = $(`<div id="html_4b1153062c104cf8c78173d8212ef1ed" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,300,000<br><b>$/sqft:</b> $411<br><b>Living:</b> 8,020 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 5 / 6.25<br><b>ZIP:</b> 98006</div>`)[0];
+                popup_bba6207ee9b5599c98dce5e94fbdfd86.setContent(html_4b1153062c104cf8c78173d8212ef1ed);
+            
+        
+
+        circle_marker_9b5f9c58858450f78d88676033a0fed2.bindPopup(popup_bba6207ee9b5599c98dce5e94fbdfd86)
+        ;
+
+        
+    
+    
+            var circle_marker_80a73c6ca0c49865fc7797a6e2d41e07 = L.circleMarker(
+                [47.6263, -122.314],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_bded9f7cc9bcf90da185c9a6c6b46fe0 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_4d4b3516bff9804555d2a663c6ffcfe1 = $(`<div id="html_4d4b3516bff9804555d2a663c6ffcfe1" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,300,000<br><b>$/sqft:</b> $428<br><b>Living:</b> 7,710 sqft | <b>Grade:</b> 12<br><b>Bed/Bath:</b> 8 / 4.0<br><b>ZIP:</b> 98112</div>`)[0];
+                popup_bded9f7cc9bcf90da185c9a6c6b46fe0.setContent(html_4d4b3516bff9804555d2a663c6ffcfe1);
+            
+        
+
+        circle_marker_80a73c6ca0c49865fc7797a6e2d41e07.bindPopup(popup_bded9f7cc9bcf90da185c9a6c6b46fe0)
+        ;
+
+        
+    
+    
+            var circle_marker_72e5c0f5a3a8bc4e3461c97105621c5b = L.circleMarker(
+                [47.6364, -122.214],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_da1665c0c467907ed9a9b3edcf0d7002 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_ed875b474c25808988e30ef9b7e2d49e = $(`<div id="html_ed875b474c25808988e30ef9b7e2d49e" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,204,000<br><b>$/sqft:</b> $666<br><b>Living:</b> 4,810 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 4 / 4.0<br><b>ZIP:</b> 98004</div>`)[0];
+                popup_da1665c0c467907ed9a9b3edcf0d7002.setContent(html_ed875b474c25808988e30ef9b7e2d49e);
+            
+        
+
+        circle_marker_72e5c0f5a3a8bc4e3461c97105621c5b.bindPopup(popup_da1665c0c467907ed9a9b3edcf0d7002)
+        ;
+
+        
+    
+    
+            var circle_marker_5178c8fad63b13bcce5f62a31ec9fcb0 = L.circleMarker(
+                [47.6307, -122.354],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_fc3a12382a5ce443d3b71b0c4805f2c8 = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_f45af8fae632ff6d17eae0a7fa4f59b8 = $(`<div id="html_f45af8fae632ff6d17eae0a7fa4f59b8" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,200,000<br><b>$/sqft:</b> $515<br><b>Living:</b> 6,210 sqft | <b>Grade:</b> 11<br><b>Bed/Bath:</b> 7 / 4.5<br><b>ZIP:</b> 98109</div>`)[0];
+                popup_fc3a12382a5ce443d3b71b0c4805f2c8.setContent(html_f45af8fae632ff6d17eae0a7fa4f59b8);
+            
+        
+
+        circle_marker_5178c8fad63b13bcce5f62a31ec9fcb0.bindPopup(popup_fc3a12382a5ce443d3b71b0c4805f2c8)
+        ;
+
+        
+    
+    
+            var circle_marker_78c0692ad0d80a9aa7dc9a47e0f6f0f6 = L.circleMarker(
+                [47.6427, -122.408],
+                {"bubblingMouseEvents": true, "color": "#f59e0b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f59e0b", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bd751ee9c97f9be78c4da013a6fd6495);
+        
+    
+        var popup_0f10f53653be24823b403136bde07acb = L.popup({
+  "maxWidth": 230,
+});
+
+        
+            
+                var html_9a770bba4680d82bcb91214e179a9e81 = $(`<div id="html_9a770bba4680d82bcb91214e179a9e81" style="width: 100.0%; height: 100.0%;"><b>Price:</b> $3,200,000<br><b>$/sqft:</b> $451<br><b>Living:</b> 7,100 sqft | <b>Grade:</b> 13<br><b>Bed/Bath:</b> 6 / 5.0<br><b>ZIP:</b> 98199</div>`)[0];
+                popup_0f10f53653be24823b403136bde07acb.setContent(html_9a770bba4680d82bcb91214e179a9e81);
+            
+        
+
+        circle_marker_78c0692ad0d80a9aa7dc9a47e0f6f0f6.bindPopup(popup_0f10f53653be24823b403136bde07acb)
+        ;
+
+        
+    
+    
+            var layer_control_80eb80b52fa107d45ba0fa078e1a3eba_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_e8acf7b1f1511bda9b1629654d83a46b,
+                },
+                overlays :  {
+                    "Top 20 Overall" : feature_group_870c282c16b74e641b44b57f16b2d812,
+                    "Top 20 Waterfront" : feature_group_058c4b994c8e61c16c25e442d0dfd2e1,
+                    "Top 20 Non-Waterfront" : feature_group_bd751ee9c97f9be78c4da013a6fd6495,
+                },
+            };
+            let layer_control_80eb80b52fa107d45ba0fa078e1a3eba = L.control.layers(
+                layer_control_80eb80b52fa107d45ba0fa078e1a3eba_layers.base_layers,
+                layer_control_80eb80b52fa107d45ba0fa078e1a3eba_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_9d20b056d4f7e395abdc7309c94f6990);
+
+        
+</script>
+</html>

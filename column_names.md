@@ -1,23 +1,23 @@
-# Column Names and descriptions for King County Data Set
+# Column Names and Descriptions — King County House Sales Dataset
 
-- **id** - unique identified for a house
-- **dateDate** - house was sold
-- **pricePrice** - is prediction target
-- **bedroomsNumber** - # of bedrooms
-- **bathroomsNumber** - # of bathrooms
-- **sqft_livingsquare** - footage of the home
-- **sqft_lotsquare** - footage of the lot
-- **floorsTotal** - floors (levels) in house
-- **waterfront** - House which has a view to a waterfront
-- **view** - Has been viewed
-- **condition** - How good the condition is ( Overall )
-- **grade** - overall grade given to the housing unit, based on King County grading system
-- **sqft_above** - square footage of house apart from basement
-- **sqft_basement** - square footage of the basement
-- **yr_built** - Built Year
-- **yr_renovated** - Year when house was renovated
-- **zipcode** - zip
-- **lat** - Latitude coordinate
-- **long** - Longitude coordinate
-- **sqft_living15** - The square footage of interior housing living space for the nearest 15 neighbors
-- **sqft_lot15** - The square footage of the land lots of the nearest 15 neighbors
+- **id** — Unique identifier for each house
+- **date** — Date the house was sold (`YYYYMMDDT000000`)
+- **price** — Sale price in USD (target variable)
+- **bedrooms** — Number of bedrooms
+- **bathrooms** — Number of bathrooms (`.5` represents a room with a toilet but no shower)
+- **sqft_living** — Interior living space in square feet
+- **sqft_lot** — Land lot area in square feet
+- **floors** — Total floors (levels) in the house
+- **waterfront** — Binary indicator (`1` = property overlooks a waterfront, `0` = no waterfront)
+- **view** — View quality index (`0` to `4`)
+- **condition** — Overall physical condition rating (`1` to `5`)
+- **grade** — Overall construction & design grade based on the King County grading system (`1` to `13`)
+- **sqft_above** — Square footage of interior housing space above ground level
+- **sqft_basement** — Square footage of interior housing space below ground level
+- **yr_built** — Year the house was initially built
+- **yr_renovated** — Year of the house's last renovation (`0` if never renovated)
+- **zipcode** — 5-digit postal code area
+- **lat** — Latitude coordinate
+- **long** — Longitude coordinate
+- **sqft_living15** — Average interior living space (sqft) of the nearest 15 neighbors
+- **sqft_lot15** — Average land lot area (sqft) of the nearest 15 neighbors
